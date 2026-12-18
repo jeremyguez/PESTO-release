@@ -12,6 +12,9 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.23425831
     description: "Model answers and result tables of the paper"
+  - type: doi
+    value: 10.64898/2026.10.17.26365766
+    description: "Preprint (medRxiv)"
 authors:
   - family-names: Guez
     given-names: Jeremy
@@ -37,3 +40,35 @@ authors:
     given-names: Mark J.
   - family-names: Karczewski
     given-names: Konrad J.
+preferred-citation:
+  type: article
+  title: "Large language model classifies prior evidence in gene-phenotype associations"
+  journal: medRxiv
+  year: 2026
+  doi: 10.64898/2026.10.17.26365766
+  url: "https://doi.org/10.64898/2026.10.17.26365766"
+  authors:
+    - family-names: Guez
+      given-names: Jeremy
+    - family-names: Auwerx
+      given-names: Chiara
+    - family-names: Lu
+      given-names: Wenhan
+    - family-names: Elsyad
+      given-names: Dinan H.
+    - family-names: Satterstrom
+      given-names: F. Kyle
+    - family-names: Berkowitz
+      given-names: Jacob
+    - family-names: Fu
+      given-names: Jack M.
+    - family-names: Betancur
+      given-names: Catalina
+    - family-names: Talkowski
+      given-names: Michael E.
+    - family-names: Tatonetti
+      given-names: Nicholas P.
+    - family-names: Daly
+      given-names: Mark J.
+    - family-names: Karczewski
+      given-names: Konrad J.

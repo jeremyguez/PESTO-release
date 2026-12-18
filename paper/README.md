@@ -1,7 +1,8 @@
 # Reproducing the paper
 
 Everything needed to redraw the figures and tables of *Large language model
-classifies prior evidence in gene–phenotype associations*. The scripts compute
+classifies prior evidence in gene–phenotype associations*
+([medRxiv](https://doi.org/10.64898/2026.10.17.26365766)). The scripts compute
 the project root as the parent of `scripts/`, so they read and write under this
 directory.
 

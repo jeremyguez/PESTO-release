@@ -11,6 +11,8 @@ levels:
 | Existing | reported human genetic evidence |
 | Established | replicated, accepted human genetic evidence |
 
+Preprint: [medRxiv, doi:10.64898/2026.10.17.26365766](https://doi.org/10.64898/2026.10.17.26365766).
+
 Two branches answer independently, and are kept apart on purpose:
 
 - **Literature.** PubMed is searched under the phenotype's synonyms and the gene's
@@ -299,7 +301,8 @@ python3 tests/script_imports.py   # every paper script still imports
 
 Guez J, Auwerx C, Lu W, Elsyad DH, Satterstrom FK, Berkowitz J, Fu JM,
 Betancur C, Talkowski ME, Tatonetti NP, Daly MJ, Karczewski KJ. Large language
-model classifies prior evidence in gene–phenotype associations. 2026.
+model classifies prior evidence in gene–phenotype associations. *medRxiv* 2026.
+doi:[10.64898/2026.10.17.26365766](https://doi.org/10.64898/2026.10.17.26365766)
 
 ## Licence
 
