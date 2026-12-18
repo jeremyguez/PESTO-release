@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use PESTO, please cite the paper and the archived release."
 title: "PESTO: prior evidence for gene-phenotype associations"
-version: 0.3.4
+version: 0.3.5
 license: MIT
 repository-code: "https://github.com/jeremyguez/PESTO-release"
 doi: 10.5281/zenodo.23426058
